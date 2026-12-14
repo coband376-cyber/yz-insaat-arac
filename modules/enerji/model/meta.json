@@ -1,0 +1,150 @@
+{
+  "modul": "enerji",
+  "baslik": "Bina Enerji Tüketimi Tahmini",
+  "gorev": "regresyon",
+  "hedef": "enerji_tuk_kWh_m2",
+  "birim": "kWh/m²",
+  "olcut": "r2",
+  "girdiler": [
+    {
+      "ad": "bina_tipi",
+      "tip": "kategori",
+      "secenekler": [
+        "Hastane",
+        "Konut",
+        "Ofis",
+        "Okul",
+        "Ticari"
+      ],
+      "varsayilan": "Ticari"
+    },
+    {
+      "ad": "iklim_bolgesi",
+      "tip": "kategori",
+      "secenekler": [
+        "1. Bölge",
+        "2. Bölge",
+        "3. Bölge",
+        "4. Bölge"
+      ],
+      "varsayilan": "2. Bölge"
+    },
+    {
+      "ad": "cephe_yonu",
+      "tip": "kategori",
+      "secenekler": [
+        "Batı",
+        "Doğu",
+        "Güney",
+        "Kuzey"
+      ],
+      "varsayilan": "Doğu"
+    },
+    {
+      "ad": "kat_sayisi",
+      "tip": "sayi",
+      "tamsayi": true,
+      "min": 1.0,
+      "max": 20.0,
+      "medyan": 10.5
+    },
+    {
+      "ad": "bina_yasi",
+      "tip": "sayi",
+      "tamsayi": true,
+      "min": 1.0,
+      "max": 50.0,
+      "medyan": 25.5
+    },
+    {
+      "ad": "brut_alan_m2",
+      "tip": "sayi",
+      "tamsayi": true,
+      "min": 361.0,
+      "max": 14868.0,
+      "medyan": 7473.0
+    },
+    {
+      "ad": "pencere_orani",
+      "tip": "sayi",
+      "tamsayi": false,
+      "min": 0.1,
+      "max": 0.49,
+      "medyan": 0.29
+    },
+    {
+      "ad": "hava_sizintisi_ACH",
+      "tip": "sayi",
+      "tamsayi": false,
+      "min": 0.53,
+      "max": 4.99,
+      "medyan": 2.4699999999999998
+    },
+    {
+      "ad": "yalitim_turu",
+      "tip": "kategori",
+      "secenekler": [
+        "Minimal",
+        "Standart",
+        "Yok",
+        "Yüksek"
+      ],
+      "varsayilan": "Yüksek"
+    },
+    {
+      "ad": "yalitim_kalinlik_cm",
+      "tip": "sayi",
+      "tamsayi": true,
+      "min": 0.0,
+      "max": 17.0,
+      "medyan": 7.0
+    },
+    {
+      "ad": "isitma_sistemi",
+      "tip": "kategori",
+      "secenekler": [
+        "Bölgesel",
+        "Dogalgaz",
+        "Elektrik",
+        "Isı Pompası"
+      ],
+      "varsayilan": "Elektrik"
+    }
+  ],
+  "siniflar": null,
+  "cv": {
+    "mae": 13.43889233737021,
+    "rmse": 17.440572929135758,
+    "r2": 0.979861624490035
+  },
+  "taban": {
+    "mae": 97.160947265625,
+    "rmse": 124.81550420262488,
+    "r2": -0.03143059693141259
+  },
+  "algoritma": "Lineer + log hedef",
+  "parametreler": {
+    "on_isleme": "OneHotEncoder + StandardScaler",
+    "hedef_donusumu": "log",
+    "cv": "KFold(5, shuffle, random_state=42)",
+    "rastgele_orman": {
+      "n_estimators": 200,
+      "max_depth": null,
+      "min_samples_leaf": 1,
+      "max_features": 1.0
+    },
+    "lineer_log_hedef": true
+  },
+  "n_egitim": 160,
+  "sinirlar": [
+    "Eğitim verisi yalnızca 160 yapay bina içerir; gerçek binalarda hata büyük olabilir.",
+    "Eğitim aralığının dışındaki değerlerde (örn. çok kalın yalıtım, çok yüksek kat sayısı) tahmin güvenilmezdir.",
+    "Yalnızca tabloda yer alan özellikleri görür; kullanıcı davranışı ve bakım durumu gibi etkiler modelde yoktur."
+  ],
+  "veri_ozeti": "3e12b9fdf64f0342d4fd576ed25b86433ec88c1bd5e63a62236f6106aa0e7d6e",
+  "paket_no": 2023232033,
+  "sklearn_versiyonu": "1.6.1",
+  "pandas_versiyonu": "2.2.3",
+  "python_versiyonu": "3.12.13",
+  "tarih": "2026-12-14"
+}

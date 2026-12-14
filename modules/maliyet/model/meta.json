@@ -1,0 +1,91 @@
+{
+  "modul": "maliyet",
+  "baslik": "İnşaat Maliyet Tahmini",
+  "gorev": "regresyon",
+  "hedef": "toplam_maliyet_TL",
+  "birim": "TL",
+  "olcut": "r2",
+  "girdiler": [
+    {
+      "ad": "alan_m2",
+      "tip": "sayi",
+      "tamsayi": true,
+      "min": 304.0,
+      "max": 3479.0,
+      "medyan": 1789.0
+    },
+    {
+      "ad": "kat_sayisi",
+      "tip": "sayi",
+      "tamsayi": true,
+      "min": 2.0,
+      "max": 15.0,
+      "medyan": 8.0
+    },
+    {
+      "ad": "insaat_yili",
+      "tip": "sayi",
+      "tamsayi": true,
+      "min": 2015.0,
+      "max": 2024.0,
+      "medyan": 2020.0
+    },
+    {
+      "ad": "zemin_sinifi",
+      "tip": "kategori",
+      "secenekler": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "varsayilan": "B"
+    },
+    {
+      "ad": "sehir",
+      "tip": "kategori",
+      "secenekler": [
+        "Adana",
+        "Ankara",
+        "Antalya",
+        "Bursa",
+        "Konya",
+        "Mersin",
+        "İstanbul",
+        "İzmir"
+      ],
+      "varsayilan": "Bursa"
+    }
+  ],
+  "siniflar": null,
+  "cv": {
+    "mae": 11360656.432148054,
+    "rmse": 16327467.937241547,
+    "r2": 0.9478847535648841
+  },
+  "taban": {
+    "mae": 59543122.171875,
+    "rmse": 72015960.87484074,
+    "r2": -0.013875516944929611
+  },
+  "algoritma": "Lineer + log hedef + log(alan, kat)",
+  "parametreler": {
+    "on_isleme": "OneHotEncoder(handle_unknown='ignore') + StandardScaler; log1p: ['alan_m2', 'kat_sayisi']",
+    "hedef_donusumu": "log (TransformedTargetRegressor, exp ile geri)",
+    "cv": "KFold(5, shuffle=True, random_state=42)",
+    "model": "LinearRegression (varsayılan ayarlar)"
+  },
+  "n_egitim": 400,
+  "sinirlar": [
+    "Model yalnızca 400 yapay projeyle eğitildi; gerçek projelerde birim fiyat, enflasyon ve piyasa koşulları farklı olduğundan hata büyük olabilir.",
+    "Eğitim aralığının dışında (alan 304–3479 m², 2–15 kat, 2015–2024 yılları) tahmin güvenilmezdir; özellikle 2024 sonrası yıllar için model fiyat artışını ancak doğrusal-log eğilimle uzatır.",
+    "Yalnızca eğitim verisindeki 8 şehir ve A–D zemin sınıfları tanınır; başka bir şehir seçilirse şehir etkisi hesaba katılmaz.",
+    "Proje süresi, kalite sınıfı, kullanım amacı ve tasarım ayrıntıları gibi maliyeti etkileyen başka etkenler modelde yoktur."
+  ],
+  "veri_ozeti": "8a56848cf131882d47d5482f22d37640e30ca79c68f51c196b7e090457ee9db5",
+  "paket_no": 2023232033,
+  "sklearn_versiyonu": "1.6.1",
+  "pandas_versiyonu": "2.2.3",
+  "python_versiyonu": "3.12.13",
+  "tarih": "2026-12-14"
+}

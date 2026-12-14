@@ -1,0 +1,97 @@
+{
+  "modul": "zemin",
+  "baslik": "Sıvılaşma Riski Tahmini",
+  "gorev": "siniflandirma",
+  "hedef": "sivilasma",
+  "birim": "",
+  "olcut": "accuracy",
+  "girdiler": [
+    {
+      "ad": "PGA_g",
+      "tip": "sayi",
+      "tamsayi": false,
+      "min": 0.2,
+      "max": 0.4,
+      "medyan": 0.3
+    },
+    {
+      "ad": "derinlik_m",
+      "tip": "sayi",
+      "tamsayi": false,
+      "min": 1.5,
+      "max": 15.0,
+      "medyan": 7.5
+    },
+    {
+      "ad": "gwt_m",
+      "tip": "sayi",
+      "tamsayi": false,
+      "min": 1.0,
+      "max": 3.0,
+      "medyan": 2.0
+    },
+    {
+      "ad": "N1_60",
+      "tip": "sayi",
+      "tamsayi": false,
+      "min": 2.9,
+      "max": 101.1,
+      "medyan": 31.3
+    },
+    {
+      "ad": "ince_dane_yuzde",
+      "tip": "sayi",
+      "tamsayi": true,
+      "min": 0.0,
+      "max": 38.0,
+      "medyan": 9.0
+    },
+    {
+      "ad": "sigma_v_eff_kPa",
+      "tip": "sayi",
+      "tamsayi": false,
+      "min": 21.2,
+      "max": 171.2,
+      "medyan": 91.0
+    }
+  ],
+  "siniflar": {
+    "0": "Sıvılaşma beklenmiyor",
+    "1": "Sıvılaşma riski var"
+  },
+  "cv": {
+    "accuracy": 0.9293286219081273,
+    "recall_pozitif": 0.8921568627450981,
+    "precision_pozitif": 0.91
+  },
+  "taban": {
+    "accuracy": 0.6395759717314488,
+    "recall_pozitif": 0.0,
+    "precision_pozitif": 0.0
+  },
+  "algoritma": "Lojistik regresyon + polinom(2)",
+  "parametreler": {
+    "on_isleme": "StandardScaler (tüm girdiler sayısal)",
+    "cv": "GroupKFold(5), sondaj_no'ya göre gruplu",
+    "secim_kurali": "recall_pozitif >= 0.8 olanlar içinde en yüksek doğruluk",
+    "lojistik": {
+      "C": 1.0,
+      "class_weight": null,
+      "max_iter": 5000
+    },
+    "polinom_derecesi": 2
+  },
+  "n_egitim": 283,
+  "sinirlar": [
+    "Model 49 sondajdan 283 yapay tabaka kaydıyla eğitildi; gerçek sahada SPT ölçüm hataları ve zemin heterojenliği sonucu belirgin şekilde değiştirebilir.",
+    "Sıvılaşma sınırına yakın tabakalarda (güvenlik faktörü ≈ 1) model en çok yanılır; sıvılaşan tabakaların yaklaşık %10'unu kaçırabilir, bu nedenle sonuç kesin bir sıvılaşma analizinin yerini tutmaz.",
+    "Eğitim aralığının dışında (PGA 0.20–0.40 g, derinlik 1.5–15 m, YASS 1–3 m, N1_60 3–101, ince dane %0–38) tahmin güvenilmezdir.",
+    "Deprem büyüklüğü (Mw), zemin plastisitesi ve yaş gibi sıvılaşmayı etkileyen etkenler modelde yoktur; kumlu olmayan zeminlerde kullanılmamalıdır."
+  ],
+  "veri_ozeti": "d8037067cd54cdf7209a657f7db6b93be2c9ca35873bfeaa443af4d1cdaf84d3",
+  "paket_no": 2023232033,
+  "sklearn_versiyonu": "1.6.1",
+  "pandas_versiyonu": "2.2.3",
+  "python_versiyonu": "3.12.13",
+  "tarih": "2026-12-14"
+}

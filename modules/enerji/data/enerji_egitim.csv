@@ -1,0 +1,161 @@
+bina_no,bina_tipi,iklim_bolgesi,cephe_yonu,kat_sayisi,bina_yasi,brut_alan_m2,pencere_orani,hava_sizintisi_ACH,yalitim_turu,yalitim_kalinlik_cm,isitma_sistemi,enerji_tuk_kWh_m2,co2_emisyon_kg_m2,ep_sinifi
+EN-111,Hastane,2. Bölge,Doğu,17,50,8901,0.28,0.65,Standart,8,Dogalgaz,371.7,79.4,F
+EN-083,Konut,3. Bölge,Kuzey,19,20,9128,0.28,1.95,Yüksek,16,Isı Pompası,113.6,13.8,C
+EN-103,Hastane,3. Bölge,Kuzey,2,44,12893,0.23,4.58,Yok,0,Bölgesel,597.0,104.9,F
+EN-166,Ofis,4. Bölge,Doğu,6,31,7028,0.29,3.58,Minimal,2,Elektrik,221.8,103.4,E
+EN-012,Hastane,3. Bölge,Kuzey,18,50,13612,0.39,0.64,Yok,2,Dogalgaz,536.4,113.6,F
+EN-077,Ticari,4. Bölge,Batı,12,32,9832,0.37,2.6,Standart,9,Isı Pompası,205.4,24.5,E
+EN-054,Hastane,1. Bölge,Güney,5,27,5349,0.15,4.85,Standart,9,Dogalgaz,371.0,79.4,F
+EN-139,Ofis,3. Bölge,Kuzey,14,24,10748,0.11,2.42,Yok,0,Isı Pompası,258.6,30.0,F
+EN-200,Ticari,4. Bölge,Doğu,7,12,14788,0.18,2.99,Standart,7,Bölgesel,148.7,26.7,C
+EN-019,Ofis,2. Bölge,Doğu,17,41,13788,0.4,0.59,Yok,1,Dogalgaz,301.2,64.0,F
+EN-164,Okul,2. Bölge,Batı,16,23,2022,0.23,3.09,Minimal,2,Bölgesel,198.9,35.2,D
+EN-150,Ticari,3. Bölge,Güney,3,36,1547,0.29,2.35,Standart,8,Bölgesel,176.6,31.6,D
+EN-085,Hastane,2. Bölge,Doğu,10,3,1361,0.41,1.82,Minimal,3,Dogalgaz,373.2,85.9,F
+EN-134,Ticari,2. Bölge,Doğu,8,22,4862,0.24,0.7,Yüksek,16,Elektrik,153.8,69.1,D
+EN-171,Hastane,2. Bölge,Doğu,20,13,6339,0.29,2.09,Yüksek,17,Elektrik,218.5,98.3,E
+EN-190,Ticari,1. Bölge,Kuzey,5,27,13885,0.38,1.98,Yüksek,16,Isı Pompası,253.2,30.9,F
+EN-053,Ticari,1. Bölge,Doğu,2,42,3849,0.25,3.31,Yüksek,15,Bölgesel,220.9,41.4,E
+EN-105,Konut,1. Bölge,Güney,5,32,7748,0.16,1.38,Yüksek,14,Bölgesel,121.7,21.7,C
+EN-046,Ticari,4. Bölge,Doğu,8,9,2231,0.46,0.94,Yok,0,Bölgesel,213.3,39.8,E
+EN-115,Ofis,2. Bölge,Güney,9,18,10024,0.46,1.2,Yüksek,14,Elektrik,131.0,56.3,C
+EN-042,Ticari,3. Bölge,Doğu,2,47,4123,0.49,2.23,Standart,9,Dogalgaz,239.6,52.5,E
+EN-024,Ticari,3. Bölge,Doğu,12,49,8240,0.21,1.92,Yüksek,15,Elektrik,139.1,62.3,C
+EN-161,Okul,4. Bölge,Kuzey,14,24,8803,0.17,2.93,Yok,0,Bölgesel,174.0,31.6,D
+EN-172,Okul,2. Bölge,Güney,19,18,3645,0.3,2.77,Standart,8,Elektrik,124.7,58.5,C
+EN-173,Okul,2. Bölge,Güney,17,23,7998,0.2,1.98,Minimal,4,Elektrik,135.5,60.0,C
+EN-170,Ticari,1. Bölge,Batı,12,28,5183,0.16,3.84,Yok,1,Dogalgaz,477.4,103.7,F
+EN-178,Ofis,4. Bölge,Güney,18,13,13377,0.42,4.8,Yok,2,Isı Pompası,220.1,27.0,E
+EN-143,Hastane,3. Bölge,Kuzey,1,37,12478,0.45,1.51,Standart,9,Isı Pompası,346.0,41.5,F
+EN-095,Okul,2. Bölge,Güney,10,43,11854,0.26,1.73,Standart,10,Elektrik,136.3,60.7,C
+EN-051,Hastane,4. Bölge,Güney,6,43,10006,0.27,4.88,Yok,0,Dogalgaz,431.0,97.7,F
+EN-129,Ofis,4. Bölge,Doğu,1,39,3494,0.31,3.08,Yüksek,17,Elektrik,125.9,54.4,C
+EN-040,Ofis,4. Bölge,Doğu,2,37,10548,0.11,3.56,Yok,2,Elektrik,264.9,124.2,F
+EN-060,Ofis,4. Bölge,Batı,8,48,2198,0.22,3.21,Yüksek,17,Dogalgaz,129.8,29.4,C
+EN-121,Hastane,1. Bölge,Doğu,16,4,445,0.13,1.78,Yok,2,Bölgesel,481.9,90.3,F
+EN-108,Okul,3. Bölge,Güney,5,25,8257,0.13,2.57,Minimal,3,Elektrik,120.6,52.5,C
+EN-163,Ofis,3. Bölge,Doğu,6,50,1704,0.19,4.72,Minimal,5,Dogalgaz,235.6,49.3,E
+EN-125,Ticari,4. Bölge,Kuzey,10,4,2682,0.45,4.27,Minimal,3,Isı Pompası,278.5,32.3,F
+EN-010,Ticari,3. Bölge,Kuzey,13,28,12907,0.44,3.89,Standart,10,Dogalgaz,270.5,59.3,F
+EN-075,Ticari,3. Bölge,Batı,11,40,10686,0.45,1.25,Standart,7,Dogalgaz,202.5,42.4,E
+EN-199,Okul,3. Bölge,Doğu,6,13,7103,0.45,3.52,Minimal,5,Dogalgaz,158.7,34.1,D
+EN-063,Ticari,1. Bölge,Güney,18,49,12907,0.13,4.83,Standart,8,Dogalgaz,286.0,60.0,F
+EN-175,Konut,2. Bölge,Kuzey,16,49,5560,0.26,0.71,Minimal,4,Isı Pompası,241.8,28.6,E
+EN-167,Ticari,2. Bölge,Doğu,3,8,9116,0.28,1.41,Yüksek,15,Bölgesel,140.8,24.5,C
+EN-123,Okul,2. Bölge,Doğu,2,2,9202,0.29,2.64,Yüksek,15,Elektrik,95.0,42.5,B
+EN-142,Okul,2. Bölge,Güney,9,17,11878,0.11,0.57,Yok,1,Isı Pompası,169.7,20.6,D
+EN-082,Ticari,3. Bölge,Kuzey,8,16,6681,0.34,2.46,Yok,1,Bölgesel,337.4,58.2,F
+EN-011,Ofis,1. Bölge,Doğu,9,27,9307,0.4,2.76,Yüksek,16,Isı Pompası,175.7,20.6,D
+EN-064,Ticari,2. Bölge,Doğu,10,39,9849,0.42,1.44,Yüksek,14,Bölgesel,192.7,34.0,D
+EN-177,Okul,4. Bölge,Doğu,20,12,14868,0.16,1.91,Standart,10,Bölgesel,98.9,17.4,B
+EN-101,Hastane,4. Bölge,Doğu,9,18,4053,0.21,1.17,Minimal,5,Isı Pompası,257.8,30.1,F
+EN-137,Ticari,4. Bölge,Güney,16,19,11467,0.28,4.01,Yüksek,16,Bölgesel,106.8,18.6,C
+EN-188,Ticari,2. Bölge,Batı,1,27,2576,0.34,2.09,Yok,0,Elektrik,403.4,189.9,F
+EN-130,Okul,3. Bölge,Güney,12,48,2518,0.29,2.16,Yok,1,Bölgesel,190.2,33.3,D
+EN-017,Okul,3. Bölge,Kuzey,2,7,8895,0.44,0.6,Yüksek,17,Bölgesel,88.8,16.1,B
+EN-073,Ticari,3. Bölge,Doğu,12,44,7986,0.37,1.21,Yok,1,Dogalgaz,278.0,61.6,F
+EN-148,Okul,3. Bölge,Kuzey,8,3,11116,0.27,2.12,Yüksek,15,Isı Pompası,98.9,11.6,B
+EN-055,Hastane,3. Bölge,Kuzey,2,2,6926,0.44,3.14,Yüksek,15,Isı Pompası,243.7,30.5,E
+EN-001,Ticari,4. Bölge,Batı,17,24,12223,0.28,0.64,Minimal,2,Bölgesel,226.9,42.8,E
+EN-099,Konut,1. Bölge,Kuzey,9,49,3166,0.38,1.8,Yüksek,17,Dogalgaz,192.6,44.4,D
+EN-151,Okul,3. Bölge,Kuzey,17,24,508,0.14,3.24,Minimal,4,Elektrik,169.1,77.8,D
+EN-093,Okul,2. Bölge,Güney,12,37,14036,0.15,2.78,Yok,1,Elektrik,199.4,91.0,D
+EN-156,Konut,2. Bölge,Güney,15,1,13679,0.46,1.53,Yüksek,15,Elektrik,95.5,44.9,B
+EN-005,Hastane,2. Bölge,Doğu,13,27,2514,0.43,1.34,Yüksek,16,Elektrik,260.6,119.1,F
+EN-168,Okul,3. Bölge,Güney,15,20,3286,0.32,1.26,Yok,2,Isı Pompası,159.3,18.5,D
+EN-126,Ofis,3. Bölge,Doğu,12,27,9116,0.45,3.75,Standart,9,Elektrik,181.9,81.9,D
+EN-098,Okul,3. Bölge,Doğu,15,38,11939,0.24,2.34,Minimal,5,Isı Pompası,153.2,17.6,D
+EN-154,Hastane,1. Bölge,Güney,18,49,2853,0.23,4.07,Minimal,2,Isı Pompası,484.5,59.1,F
+EN-009,Ticari,1. Bölge,Doğu,9,37,10295,0.29,4.16,Yüksek,16,Elektrik,227.8,99.0,E
+EN-084,Hastane,2. Bölge,Kuzey,5,6,1111,0.21,3.27,Yok,2,Dogalgaz,577.0,126.9,F
+EN-160,Ticari,2. Bölge,Batı,19,45,6061,0.25,2.84,Standart,10,Isı Pompası,290.9,35.8,F
+EN-086,Ofis,2. Bölge,Doğu,9,13,7013,0.27,2.22,Yüksek,17,Isı Pompası,151.7,17.5,D
+EN-087,Konut,4. Bölge,Batı,20,24,970,0.12,4.76,Yüksek,17,Elektrik,101.5,47.9,C
+EN-014,Konut,1. Bölge,Doğu,18,25,5224,0.18,1.04,Yüksek,17,Elektrik,118.0,52.6,C
+EN-035,Ofis,2. Bölge,Doğu,12,42,361,0.24,4.98,Standart,9,Dogalgaz,269.2,57.0,F
+EN-174,Okul,4. Bölge,Batı,5,49,8467,0.37,4.92,Yüksek,17,Dogalgaz,118.5,27.0,C
+EN-094,Hastane,3. Bölge,Güney,4,14,14748,0.32,3.55,Minimal,5,Elektrik,338.5,157.6,F
+EN-181,Hastane,2. Bölge,Kuzey,1,48,14565,0.36,1.78,Yok,1,Isı Pompası,598.7,74.1,F
+EN-034,Ticari,1. Bölge,Batı,3,30,2885,0.11,0.82,Yüksek,17,Elektrik,171.5,77.7,D
+EN-022,Ofis,1. Bölge,Güney,13,7,6244,0.46,4.6,Standart,8,Isı Pompası,257.9,29.7,F
+EN-133,Okul,2. Bölge,Kuzey,17,2,7798,0.36,4.57,Minimal,3,Bölgesel,217.6,40.0,E
+EN-191,Ofis,1. Bölge,Doğu,12,44,1398,0.4,4.86,Minimal,3,Bölgesel,417.9,75.6,F
+EN-088,Ticari,3. Bölge,Batı,20,11,2682,0.24,3.28,Yüksek,17,Elektrik,142.6,67.3,C
+EN-122,Okul,1. Bölge,Batı,5,45,600,0.37,3.41,Yüksek,15,Elektrik,179.7,82.1,D
+EN-109,Ofis,2. Bölge,Kuzey,9,47,9875,0.17,3.49,Yüksek,16,Elektrik,199.6,90.2,D
+EN-104,Ticari,1. Bölge,Güney,15,13,9791,0.32,1.62,Yüksek,14,Elektrik,145.0,65.6,C
+EN-146,Ofis,2. Bölge,Doğu,6,2,3772,0.25,1.64,Yok,1,Dogalgaz,261.3,57.9,F
+EN-038,Ticari,2. Bölge,Güney,18,13,6741,0.18,0.64,Standart,7,Elektrik,154.2,68.5,D
+EN-159,Okul,2. Bölge,Kuzey,7,27,3638,0.36,4.24,Standart,7,Isı Pompası,173.1,21.3,D
+EN-070,Konut,1. Bölge,Batı,6,15,6511,0.17,1.54,Yok,2,Isı Pompası,266.4,32.3,F
+EN-090,Hastane,4. Bölge,Kuzey,11,14,10021,0.24,1.1,Yok,0,Elektrik,345.9,153.1,F
+EN-003,Okul,2. Bölge,Doğu,3,44,9260,0.27,2.48,Yüksek,15,Dogalgaz,119.9,25.5,C
+EN-020,Hastane,2. Bölge,Batı,4,24,10055,0.11,2.81,Yüksek,15,Bölgesel,245.9,44.2,E
+EN-068,Ofis,2. Bölge,Kuzey,10,20,4141,0.29,2.11,Yüksek,17,Bölgesel,165.2,30.3,D
+EN-176,Hastane,3. Bölge,Güney,18,1,2218,0.38,1.47,Minimal,4,Isı Pompası,248.6,29.5,E
+EN-052,Ticari,2. Bölge,Batı,2,11,9652,0.11,4.66,Yok,0,Isı Pompası,364.1,42.0,F
+EN-079,Ofis,2. Bölge,Doğu,11,2,6970,0.36,3.98,Yüksek,16,Elektrik,142.1,62.3,C
+EN-044,Okul,4. Bölge,Güney,10,14,978,0.39,0.8,Standart,7,Elektrik,83.8,36.6,B
+EN-065,Ticari,4. Bölge,Kuzey,16,35,8088,0.43,1.75,Standart,7,Elektrik,188.9,86.1,D
+EN-067,Hastane,1. Bölge,Güney,18,5,11617,0.29,4.88,Yok,1,Dogalgaz,545.5,115.4,F
+EN-144,Ticari,1. Bölge,Batı,13,27,2472,0.48,4.26,Yok,0,Isı Pompası,510.3,59.2,F
+EN-062,Ticari,3. Bölge,Batı,5,11,12979,0.46,2.18,Yok,2,Dogalgaz,302.1,63.9,F
+EN-021,Okul,2. Bölge,Doğu,5,32,14645,0.17,1.99,Minimal,5,Dogalgaz,157.2,34.5,D
+EN-145,Hastane,2. Bölge,Kuzey,1,33,3476,0.24,2.67,Yok,0,Elektrik,593.1,259.4,F
+EN-155,Konut,4. Bölge,Batı,17,8,6197,0.1,4.71,Minimal,2,Elektrik,172.6,78.0,D
+EN-184,Konut,2. Bölge,Batı,14,37,1609,0.48,4.54,Yüksek,17,Isı Pompası,170.3,19.7,D
+EN-015,Konut,2. Bölge,Güney,10,30,6081,0.43,3.87,Yüksek,17,Elektrik,134.8,58.4,C
+EN-141,Hastane,1. Bölge,Doğu,3,16,3289,0.49,1.52,Standart,10,Dogalgaz,380.9,84.0,F
+EN-140,Ticari,3. Bölge,Batı,14,42,5952,0.47,3.75,Minimal,2,Dogalgaz,330.4,69.9,F
+EN-076,Ofis,1. Bölge,Doğu,17,33,9928,0.45,3.55,Standart,7,Bölgesel,289.4,53.4,F
+EN-080,Konut,3. Bölge,Doğu,2,30,2074,0.34,1.62,Yok,2,Elektrik,201.8,86.6,E
+EN-023,Okul,1. Bölge,Doğu,11,21,13447,0.43,0.53,Yok,0,Elektrik,212.9,94.6,E
+EN-059,Okul,4. Bölge,Güney,16,45,4395,0.16,3.55,Yüksek,15,Dogalgaz,76.5,17.0,B
+EN-102,Konut,1. Bölge,Batı,5,28,389,0.19,2.15,Standart,10,Elektrik,183.5,81.8,D
+EN-110,Okul,3. Bölge,Batı,4,3,4182,0.24,1.07,Standart,10,Dogalgaz,118.4,26.0,C
+EN-033,Hastane,1. Bölge,Doğu,16,33,4496,0.26,1.23,Yok,1,Dogalgaz,581.2,128.3,F
+EN-179,Ofis,2. Bölge,Güney,15,18,8518,0.4,4.1,Standart,9,Dogalgaz,202.2,45.9,E
+EN-074,Okul,3. Bölge,Batı,15,26,1873,0.17,0.98,Yüksek,15,Elektrik,95.3,43.3,B
+EN-165,Hastane,1. Bölge,Doğu,19,2,11299,0.39,3.3,Standart,9,Bölgesel,408.9,74.7,F
+EN-056,Ticari,2. Bölge,Batı,15,39,7277,0.4,0.95,Yüksek,14,Isı Pompası,184.5,22.1,D
+EN-036,Konut,2. Bölge,Güney,13,35,6485,0.34,4.75,Yüksek,16,Elektrik,129.9,55.6,C
+EN-050,Okul,1. Bölge,Kuzey,4,26,5680,0.42,1.08,Minimal,5,Isı Pompası,231.7,28.1,E
+EN-153,Konut,1. Bölge,Kuzey,14,13,10189,0.44,2.09,Minimal,3,Bölgesel,267.3,46.4,F
+EN-138,Hastane,4. Bölge,Batı,16,3,7523,0.28,2.67,Standart,7,Bölgesel,261.4,46.1,F
+EN-037,Ticari,2. Bölge,Kuzey,19,15,1702,0.39,2.1,Yüksek,14,Bölgesel,171.4,31.4,D
+EN-004,Konut,4. Bölge,Güney,19,15,14837,0.16,0.64,Yüksek,14,Bölgesel,70.8,12.2,A
+EN-041,Okul,2. Bölge,Doğu,4,49,10424,0.1,2.91,Standart,10,Isı Pompası,150.1,17.1,D
+EN-071,Hastane,3. Bölge,Doğu,17,41,6089,0.22,4.99,Yok,0,Dogalgaz,492.3,104.2,F
+EN-096,Okul,4. Bölge,Doğu,2,9,8157,0.39,3.45,Standart,9,Isı Pompası,111.9,13.0,C
+EN-106,Hastane,3. Bölge,Doğu,6,6,11106,0.15,3.14,Yüksek,15,Elektrik,186.1,80.7,D
+EN-182,Okul,3. Bölge,Kuzey,18,33,3793,0.3,2.33,Minimal,3,Elektrik,196.2,90.7,D
+EN-158,Ofis,3. Bölge,Güney,20,34,4908,0.26,4.34,Yok,0,Bölgesel,235.8,42.5,E
+EN-048,Okul,4. Bölge,Güney,5,32,1920,0.4,1.99,Minimal,5,Bölgesel,137.4,24.7,C
+EN-193,Ticari,3. Bölge,Kuzey,7,47,14206,0.14,3.42,Minimal,5,Bölgesel,291.3,52.0,F
+EN-018,Ofis,4. Bölge,Batı,13,40,4750,0.17,4.11,Yok,1,Dogalgaz,300.8,69.0,F
+EN-061,Konut,1. Bölge,Doğu,2,42,10483,0.3,0.93,Yok,0,Bölgesel,289.7,53.0,F
+EN-113,Okul,3. Bölge,Kuzey,12,22,8583,0.26,4.99,Yüksek,14,Elektrik,115.6,53.0,C
+EN-069,Hastane,2. Bölge,Kuzey,20,32,10937,0.1,2.04,Standart,10,Dogalgaz,361.3,82.9,F
+EN-026,Konut,2. Bölge,Kuzey,4,9,9172,0.15,4.57,Yüksek,17,Bölgesel,132.9,24.0,C
+EN-039,Konut,3. Bölge,Batı,17,5,3673,0.31,4.84,Minimal,3,Bölgesel,197.4,36.7,D
+EN-049,Konut,4. Bölge,Doğu,11,35,2297,0.4,3.93,Yok,0,Elektrik,208.7,98.1,E
+EN-162,Ticari,4. Bölge,Batı,15,27,1396,0.24,1.61,Yok,0,Elektrik,253.2,113.4,F
+EN-149,Hastane,2. Bölge,Güney,9,9,13631,0.48,3.7,Yüksek,14,Isı Pompası,245.7,28.9,E
+EN-112,Hastane,3. Bölge,Batı,8,33,1360,0.22,1.0,Yok,2,Dogalgaz,446.2,94.3,F
+EN-136,Ofis,3. Bölge,Doğu,12,11,8455,0.33,2.65,Yok,1,Elektrik,249.1,115.7,E
+EN-097,Ticari,3. Bölge,Kuzey,10,4,5765,0.22,1.47,Yüksek,14,Bölgesel,123.2,22.5,C
+EN-008,Ofis,2. Bölge,Güney,15,21,12433,0.26,0.93,Standart,7,Isı Pompası,158.6,19.2,D
+EN-028,Okul,2. Bölge,Batı,14,22,6691,0.33,2.61,Standart,8,Bölgesel,164.5,30.5,D
+EN-183,Ofis,2. Bölge,Güney,1,28,14387,0.29,4.31,Yok,0,Dogalgaz,317.8,67.3,F
+EN-131,Okul,4. Bölge,Doğu,16,19,743,0.39,1.95,Standart,8,Bölgesel,109.4,20.1,C
+EN-029,Ticari,2. Bölge,Batı,5,20,12248,0.48,1.22,Yok,2,Bölgesel,346.9,59.9,F
+EN-180,Ticari,2. Bölge,Batı,4,36,4169,0.23,3.64,Yok,1,Isı Pompası,405.5,46.9,F
+EN-157,Hastane,2. Bölge,Doğu,19,10,14663,0.38,2.07,Yok,0,Dogalgaz,479.8,110.6,F
+EN-117,Hastane,4. Bölge,Batı,9,4,8382,0.17,1.88,Standart,10,Elektrik,214.1,99.4,E
+EN-030,Konut,2. Bölge,Kuzey,6,34,11714,0.37,1.51,Standart,10,Bölgesel,193.5,35.7,D
+EN-196,Hastane,2. Bölge,Kuzey,12,40,9370,0.49,2.96,Standart,9,Elektrik,489.2,210.1,F
+EN-078,Hastane,3. Bölge,Doğu,4,21,13155,0.4,3.4,Yok,0,Dogalgaz,406.9,87.2,F
+EN-185,Ticari,2. Bölge,Doğu,10,43,3096,0.21,1.16,Yok,0,Isı Pompası,360.5,43.2,F
+EN-027,Ticari,3. Bölge,Doğu,4,24,8431,0.49,3.07,Minimal,3,Dogalgaz,262.1,55.8,F
+EN-135,Ticari,1. Bölge,Doğu,10,17,12882,0.42,2.77,Yüksek,14,Dogalgaz,182.8,40.7,D
+EN-002,Okul,1. Bölge,Kuzey,12,15,7423,0.18,1.07,Minimal,4,Elektrik,207.4,94.7,E

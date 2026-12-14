@@ -1,0 +1,105 @@
+{
+  "modul": "sehim",
+  "baslik": "Kiriş Sehim Tahmini",
+  "gorev": "regresyon",
+  "hedef": "sehim_mm",
+  "birim": "mm",
+  "olcut": "r2",
+  "girdiler": [
+    {
+      "ad": "malzeme",
+      "tip": "kategori",
+      "secenekler": [
+        "Ahşap",
+        "Beton",
+        "Çelik"
+      ],
+      "varsayilan": "Çelik"
+    },
+    {
+      "ad": "kesit_tipi",
+      "tip": "kategori",
+      "secenekler": [
+        "Dikdörtgen",
+        "HEA",
+        "IPE",
+        "T-Kesit"
+      ],
+      "varsayilan": "IPE"
+    },
+    {
+      "ad": "aciklik_m",
+      "tip": "sayi",
+      "tamsayi": false,
+      "min": 2.2,
+      "max": 12.0,
+      "medyan": 7.75
+    },
+    {
+      "ad": "yayili_yuk_kNm",
+      "tip": "sayi",
+      "tamsayi": false,
+      "min": 5.1,
+      "max": 79.7,
+      "medyan": 38.5
+    },
+    {
+      "ad": "noktasal_yuk_kN",
+      "tip": "sayi",
+      "tamsayi": false,
+      "min": 0.0,
+      "max": 149.4,
+      "medyan": 55.95
+    },
+    {
+      "ad": "kesit_genislik_m",
+      "tip": "sayi",
+      "tamsayi": false,
+      "min": 0.1,
+      "max": 0.4,
+      "medyan": 0.24
+    },
+    {
+      "ad": "kesit_yukseklik_m",
+      "tip": "sayi",
+      "tamsayi": false,
+      "min": 0.2,
+      "max": 0.8,
+      "medyan": 0.56
+    }
+  ],
+  "siniflar": null,
+  "cv": {
+    "mae": 1.4393669350948917,
+    "rmse": 2.8884834660875742,
+    "r2": 0.9888868328321995
+  },
+  "taban": {
+    "mae": 19.481305640625,
+    "rmse": 27.45429475761751,
+    "r2": -0.003965200370019906
+  },
+  "algoritma": "Polinom(2) Ridge + log hedef + log girdiler",
+  "parametreler": {
+    "on_isleme": "OneHotEncoder(handle_unknown='ignore') + StandardScaler; sayısal girdilere log1p",
+    "hedef_donusumu": "log (TransformedTargetRegressor, exp ile geri)",
+    "cv": "KFold(5, shuffle=True, random_state=42)",
+    "polinom_derecesi": 2,
+    "ridge": {
+      "alpha": 1.0
+    }
+  },
+  "n_egitim": 400,
+  "sinirlar": [
+    "Model yalnızca basit mesnetli kirişe benzer 400 yapay örnekle eğitildi; konsol, sürekli kiriş veya farklı mesnet koşullarında sonuç yanıltıcıdır.",
+    "Eğitim aralığının dışında (açıklık 2.2–12 m, yayılı yük 5–80 kN/m, noktasal yük 0–150 kN, kesit 0.10–0.40 × 0.20–0.80 m) tahmin güvenilmezdir; sehim açıklığın 3–4. kuvvetiyle büyüdüğü için dışarıya taşmada hata hızla artar.",
+    "Malzemenin elastisite modülü yalnızca Çelik/Beton/Ahşap sınıfı olarak bilinir; betonun çatlaması, sünme ve rötre gibi zamana bağlı etkiler modelde yoktur.",
+    "Çok küçük sehimlerde (birkaç mm altı) bağıl hata büyüktür; sonuç L/300 gibi bir sınır kontrolü için kesin hesap yerine ön tahmin olarak kullanılmalıdır."
+  ],
+  "veri_ozeti": "dcf9ecad6c7b226b22834f16d174581585bddaabfb7966d7516841d8f5d32e8d",
+  "paket_no": 2023232033,
+  "sklearn_versiyonu": "1.6.1",
+  "pandas_versiyonu": "2.2.3",
+  "python_versiyonu": "3.12.13",
+  "tarih": "2026-12-14"
+}

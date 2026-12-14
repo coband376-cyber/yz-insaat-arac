@@ -1,0 +1,2 @@
+Bu klasore VeriPaketi icindeki egitim verisi (CSV) gelir.
+Bu dosya yalnizca klasorun GitHub'da gorunmesi icindir.

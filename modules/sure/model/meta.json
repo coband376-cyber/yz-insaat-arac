@@ -1,0 +1,91 @@
+{
+  "modul": "sure",
+  "baslik": "Yapım Süresi Tahmini",
+  "gorev": "regresyon",
+  "hedef": "sure_ay",
+  "birim": "ay",
+  "olcut": "r2",
+  "girdiler": [
+    {
+      "ad": "alan_m2",
+      "tip": "sayi",
+      "tamsayi": true,
+      "min": 304.0,
+      "max": 3455.0,
+      "medyan": 1753.0
+    },
+    {
+      "ad": "kat_sayisi",
+      "tip": "sayi",
+      "tamsayi": true,
+      "min": 2.0,
+      "max": 15.0,
+      "medyan": 9.0
+    },
+    {
+      "ad": "insaat_yili",
+      "tip": "sayi",
+      "tamsayi": true,
+      "min": 2015.0,
+      "max": 2024.0,
+      "medyan": 2020.0
+    },
+    {
+      "ad": "zemin_sinifi",
+      "tip": "kategori",
+      "secenekler": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "varsayilan": "B"
+    },
+    {
+      "ad": "sehir",
+      "tip": "kategori",
+      "secenekler": [
+        "Adana",
+        "Ankara",
+        "Antalya",
+        "Bursa",
+        "Konya",
+        "Mersin",
+        "İstanbul",
+        "İzmir"
+      ],
+      "varsayilan": "İzmir"
+    }
+  ],
+  "siniflar": null,
+  "cv": {
+    "mae": 2.016925399103934,
+    "rmse": 2.623349016991069,
+    "r2": 0.8481687940730449
+  },
+  "taban": {
+    "mae": 5.470571875000001,
+    "rmse": 6.738949139725904,
+    "r2": -0.0019204722730779
+  },
+  "algoritma": "Lineer regresyon",
+  "parametreler": {
+    "on_isleme": "OneHotEncoder(handle_unknown='ignore') + StandardScaler",
+    "hedef_donusumu": "yok",
+    "cv": "KFold(5, shuffle=True, random_state=42)",
+    "model": "LinearRegression (varsayılan ayarlar)"
+  },
+  "n_egitim": 400,
+  "sinirlar": [
+    "Model 400 yapay projeyle eğitildi; gerçek şantiyelerde hava koşulları, finansman, malzeme tedariki ve iş gücü gecikmeleri süreyi büyük ölçüde değiştirebilir.",
+    "Süredeki değişimin yaklaşık %15'i girdilerle açıklanamıyor; tek bir proje için tahmin ortalama ±2 ay civarında sapabilir.",
+    "Eğitim aralığının dışında (alan 304–3455 m², 2–15 kat, 2015–2024 yılları) ve verideki 8 şehir dışında tahmin güvenilmezdir.",
+    "Lineer yapı nedeniyle alan ve kat sayısının etkisi sabit eğimle varsayılır; çok büyük veya çok küçük projelerde gerçek ilişki doğrusal olmayabilir."
+  ],
+  "veri_ozeti": "7003e720f8378a08c60347e6b7ee0559616d84aaea6baaa30fe1ce7d2e2ab4d8",
+  "paket_no": 2023232033,
+  "sklearn_versiyonu": "1.6.1",
+  "pandas_versiyonu": "2.2.3",
+  "python_versiyonu": "3.12.13",
+  "tarih": "2026-12-14"
+}

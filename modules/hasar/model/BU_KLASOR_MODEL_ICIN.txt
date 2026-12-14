@@ -1,0 +1,2 @@
+Bu klasore egitim sonunda model.joblib ve meta.json gelir (train.py uretir).
+Bu dosyayi silmeyin/silseniz de olur; yalnizca klasorun GitHub'da gorunmesi icindir.
