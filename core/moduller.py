@@ -73,10 +73,13 @@ MODULLER = {
     ),
     "beton": dict(
         sira=7, baslik="Beton Dayanımı Tahmini",
-        ozet="Beton karışım bileşenlerine göre basınç dayanımı (MPa). Veri gelecek hafta verilecek.",
-        gorev="regresyon", hedef=None, birim="MPa",
+        ozet="Beton karışım bileşenlerine ve yaşına göre basınç dayanımı (MPa).",
+        gorev="regresyon", hedef="dayanim_MPa", birim="MPa",
         gosterim=dict(carpan=1.0, birim="MPa", ondalik=1),
-        veri=None, girdiler=None, negatif_olamaz=True, olcut="r2", hazir_degil=True,
+        veri="beton_egitim.csv",
+        girdiler=["cimento_kg", "curuf_kg", "kul_kg", "su_kg", "superakiskan_kg", "iri_agrega_kg",
+                  "ince_agrega_kg", "yas_gun"],
+        negatif_olamaz=True, olcut="r2",
     ),
 }
 

@@ -37,7 +37,7 @@
  },
  "beton": {
   "olcut": "r2",
-  "gecer": 0.7,
-  "hedef": 0.85
+  "gecer": 0.8,
+  "hedef": 0.92
  }
 }

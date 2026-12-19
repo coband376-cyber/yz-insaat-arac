@@ -1,0 +1,107 @@
+{
+  "modul": "beton",
+  "baslik": "Beton Dayanımı Tahmini",
+  "gorev": "regresyon",
+  "hedef": "dayanim_MPa",
+  "birim": "MPa",
+  "olcut": "r2",
+  "girdiler": [
+    {
+      "ad": "cimento_kg",
+      "tip": "sayi",
+      "tamsayi": false,
+      "min": 121.6,
+      "max": 539.8,
+      "medyan": 300.65
+    },
+    {
+      "ad": "curuf_kg",
+      "tip": "sayi",
+      "tamsayi": false,
+      "min": 0.0,
+      "max": 296.8,
+      "medyan": 61.5
+    },
+    {
+      "ad": "kul_kg",
+      "tip": "sayi",
+      "tamsayi": false,
+      "min": 0.0,
+      "max": 198.7,
+      "medyan": 27.0
+    },
+    {
+      "ad": "su_kg",
+      "tip": "sayi",
+      "tamsayi": false,
+      "min": 125.6,
+      "max": 224.9,
+      "medyan": 174.45
+    },
+    {
+      "ad": "superakiskan_kg",
+      "tip": "sayi",
+      "tamsayi": false,
+      "min": 0.02,
+      "max": 19.99,
+      "medyan": 6.925
+    },
+    {
+      "ad": "iri_agrega_kg",
+      "tip": "sayi",
+      "tamsayi": false,
+      "min": 842.3,
+      "max": 1324.7,
+      "medyan": 1048.85
+    },
+    {
+      "ad": "ince_agrega_kg",
+      "tip": "sayi",
+      "tamsayi": false,
+      "min": 466.2,
+      "max": 867.7,
+      "medyan": 641.45
+    },
+    {
+      "ad": "yas_gun",
+      "tip": "sayi",
+      "tamsayi": true,
+      "min": 3.0,
+      "max": 365.0,
+      "medyan": 56.0
+    }
+  ],
+  "siniflar": null,
+  "cv": {
+    "mae": 2.741202621695529,
+    "rmse": 3.646626437311958,
+    "r2": 0.9561810442886319
+  },
+  "taban": {
+    "mae": 14.451396093749999,
+    "rmse": 17.51954008597882,
+    "r2": -0.011404480250621463
+  },
+  "algoritma": "Polinom(2) Ridge + log(yaş)",
+  "parametreler": {
+    "on_isleme": "StandardScaler; yas_gun için log1p",
+    "cv": "KFold(5, shuffle=True, random_state=42)",
+    "polinom_derecesi": 2,
+    "ridge": {
+      "alpha": 1.0
+    }
+  },
+  "n_egitim": 400,
+  "sinirlar": [
+    "Model 400 yapay karışımla eğitildi; gerçek betonda çimento tipi, agrega kalitesi, kür koşulları (sıcaklık, nem) ve döküm işçiliği dayanımı belirgin şekilde değiştirebilir, bunlar modelde yoktur.",
+    "Eğitim aralığının dışında (çimento 122–540 kg, su 126–225 kg, yaş 3–365 gün vb.) tahmin güvenilmezdir; ikinci derece polinom terimleri nedeniyle aralık dışına çıkıldıkça hata hızla büyüyebilir.",
+    "Tek bir karışım için tahmin ortalama yaklaşık ±3–4 MPa sapabilir; sonuç laboratuvar küp/silindir deneyinin ya da TS EN 206 uygunluk değerlendirmesinin yerini tutmaz.",
+    "Model eğitim verisindeki yaşlar (3, 7, 14, 28, 56, 90, 180, 365 gün) arasında yumuşak bir eğri varsayar; çok erken yaşlarda (3 günden önce) ya da 1 yıldan sonra dayanım gelişimini doğru vermez."
+  ],
+  "veri_ozeti": "886cf4399d50767bd8b3933479512a81f9ad2b5f78d53eb94ef11b3e94c3fa3f",
+  "paket_no": 2023232033,
+  "sklearn_versiyonu": "1.6.1",
+  "pandas_versiyonu": "2.2.3",
+  "python_versiyonu": "3.12.13",
+  "tarih": "2026-12-19"
+}

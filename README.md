@@ -10,7 +10,7 @@ Bu depo, derste gördüğümüz yedi tahmin probleminin **tek bir Streamlit uygu
 | 4 | Bina hasarı | sınıflandırma | sizin |
 | 5 | Sıvılaşma riski | sınıflandırma | sizin |
 | 6 | Enerji tüketimi | regresyon | **örnek, hazır verilmiştir** |
-| 7 | Beton dayanımı | regresyon | veri gelecek hafta verilecek |
+| 7 | Beton dayanımı | regresyon | sizin |
 
 **Kural:** En az **3 modülü** tamamlamanız zorunludur. Her ek modül ek puan getirir. Enerji modülü örnektir ve zorunlu üç modülün sayısına dahil değildir.
 
@@ -42,7 +42,7 @@ Gerekenler: GitHub hesabı, Streamlit Community Cloud hesabı (GitHub ile giriş
 4. `yz-insaat-arac` klasörünün **içindeki her şeyi** seçin (Ctrl+A) ve tarayıcıya sürükleyin. **Klasörün kendisini değil, içindekileri** sürükleyin.
 5. Yükleme ilerleme çubukları bitene kadar bekleyin, sayfayı kapatmayın. Sonra **Commit changes** deyin.
 
-**Kontrol:** Depo ana sayfasında şu altı öğeyi doğrudan görmelisiniz: `app.py`, `requirements.txt`, `core`, `modules`, `pages`, `tools`. `app.py` bir alt klasörün içinde görünüyorsa yanlış yüklemişsiniz; depoyu silip (Settings → en altta Delete) yeniden başlayın. `modules` içinde yedi klasör (`beton`, `enerji`, `hasar`, `maliyet`, `sehim`, `sure`, `zemin`) olmalı. Her birinde `model` klasörü, `beton` hariç beş öğrenci modülünde `data` klasörü de vardır.
+**Kontrol:** Depo ana sayfasında şu altı öğeyi doğrudan görmelisiniz: `app.py`, `requirements.txt`, `core`, `modules`, `pages`, `tools`. `app.py` bir alt klasörün içinde görünüyorsa yanlış yüklemişsiniz; depoyu silip (Settings → en altta Delete) yeniden başlayın. `modules` içinde yedi klasör (`beton`, `enerji`, `hasar`, `maliyet`, `sehim`, `sure`, `zemin`) olmalı. Her birinde `model` ve `data` klasörü vardır.
 
 ### Adım 2 — Kendi veri paketinizi ekleyin
 
@@ -51,7 +51,7 @@ Gerekenler: GitHub hesabı, Streamlit Community Cloud hesabı (GitHub ile giriş
 3. Paketteki **`modules` klasörünü** ve **`ogrenci_kimligi.json`** dosyasını sürükleyin. (`OKU_BENI.txt`'yi yüklemeyin.) Mevcut klasörlerle birleşir, hiçbir şey silinmez.
 4. **Commit changes** deyin.
 
-**Kontrol:** `modules/maliyet/data/` içinde `maliyet_egitim.csv` görünüyor mu? Aynı şekilde `sure`, `sehim`, `hasar`, `zemin` için de kendi `*_egitim.csv` dosyaları olmalı. Ana sayfada `ogrenci_kimligi.json` var mı? `enerji/data` içindeki CSV (zaten vardı) yerinde mi?
+**Kontrol:** `modules/maliyet/data/` içinde `maliyet_egitim.csv` görünüyor mu? Aynı şekilde `sure`, `sehim`, `hasar`, `zemin` ve `beton` (`beton_egitim.csv`) için de kendi `*_egitim.csv` dosyaları olmalı. Ana sayfada `ogrenci_kimligi.json` var mı? `enerji/data` içindeki CSV (zaten vardı) yerinde mi?
 
 ### Adım 3 — Bir modül seçin ve train.py'yi tamamlayın
 
